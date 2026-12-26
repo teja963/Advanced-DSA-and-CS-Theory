@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="Q_ZsLJstPfYgno72QKXt">
-    <mxGraphModel dx="8630" dy="5130" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4455" dy="3891" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -630,13 +630,13 @@
           <mxGeometry height="174.5" width="280" x="2570" y="-94.5" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="220" width="220" x="-17" y="-1435" as="geometry" />
+          <mxGeometry height="220" width="220" x="-17" y="-1157" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;VIEWS&lt;/font&gt;&lt;/b&gt;" vertex="1">
-          <mxGeometry height="50" width="200" x="-7" y="-1155" as="geometry" />
+          <mxGeometry height="50" width="200" x="-3" y="-1249" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Saved queries=&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font size=&quot;4&quot;&gt;&lt;b&gt;Simple Table name&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;which combines one or more tables&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="215" x="-12" y="-1345" as="geometry" />
+          <mxGeometry height="30" width="215" x="-12" y="-1067" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-10" edge="1" parent="1" source="g2y2TbSnuavHlpRjAEpv-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IJyYXr3EG7hztX1UU505-59">
           <mxGeometry relative="1" x="0.2698" as="geometry">
@@ -667,8 +667,8 @@
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="120" y="-1176" as="sourcePoint" />
-            <mxPoint x="120" y="-1206" as="targetPoint" />
+            <mxPoint x="95" y="-1190" as="sourcePoint" />
+            <mxPoint x="95" y="-1160" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="JcuWZLHsS8QbQWgBoBUI-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;div&gt;Creates and Schedules the job. Coordinates checkpoints&lt;/div&gt;&lt;/div&gt;" vertex="1">
@@ -1097,7 +1097,7 @@
         <mxCell id="XvebUpeBqL2pBG6iBFPe-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Worker pods&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="118" width="130" x="-1845" y="150" as="geometry" />
         </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;br&gt;Running Connector Instances[Tasks]&lt;/b&gt;&lt;div&gt;-postgres-connector.*(1,2,3).json[include each slot + publication]&lt;br&gt;-starrocks-graph-source.json&lt;/div&gt;&lt;div&gt;-neo4j-graph-sink.json&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="XvebUpeBqL2pBG6iBFPe-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;br&gt;Running Connector Instances[Tasks]&lt;/b&gt;&lt;div&gt;-cdc-wal-postgres.json,[postgres-connector.*(1,2,3).json]&lt;br&gt;-starrocks-graph-source.json&lt;/div&gt;&lt;div&gt;-neo4j-graph-sink.json&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="60" width="407.5" x="-1842.5" y="390" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-45" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
@@ -1106,20 +1106,17 @@
         <mxCell id="XvebUpeBqL2pBG6iBFPe-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
           <mxGeometry height="60" width="209" x="-1654.5" y="169" as="geometry" />
         </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Debezium Postgres connector&lt;/b&gt;&lt;div&gt;&lt;b&gt;Plugin Jar: &lt;/b&gt;pgoutput&lt;/div&gt;&lt;div&gt;(WAL changes through pgoutput + replication slot&lt;br&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+        <mxCell id="XvebUpeBqL2pBG6iBFPe-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Debezium Postgres connector&lt;/b&gt;&lt;div&gt;&lt;b&gt;Plugin: &lt;/b&gt;pgoutput&lt;/div&gt;&lt;div&gt;(WAL changes through pgoutput + replication slot&lt;br&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="180" x="-1638" y="190" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Apicurio Avro Convertor" vertex="1">
           <mxGeometry height="15" width="209" x="-1656" y="337" as="geometry" />
         </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Postgresql JDBC&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;libraries&lt;/span&gt;" vertex="1">
+        <mxCell id="XvebUpeBqL2pBG6iBFPe-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Postgresql JDBC&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;libraries, MySql Jar&lt;/span&gt;" vertex="1">
           <mxGeometry height="15" width="209" x="-1656" y="358" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Installed Plugins(Jars)&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="150" x="-1618" y="145" as="geometry" />
-        </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;WAL changes&lt;/b&gt;&lt;div&gt;&lt;b&gt;through pgoutput&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;+&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;replication_slot&lt;/b&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="140" x="-1921" y="692" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-59" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="P1" vertex="1">
           <mxGeometry height="70" width="30" x="-1795" y="180" as="geometry" />
@@ -1947,11 +1944,143 @@
         <mxCell id="8mJPIM1YLS5qtY20Rw9D-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Connector is a plugin that runs as a task inside these pods" vertex="1">
           <mxGeometry height="30" width="419" x="-1853" y="-72" as="geometry" />
         </mxCell>
-        <mxCell id="8mJPIM1YLS5qtY20Rw9D-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="JDBC Source:(&lt;b&gt;Plugin Jar&lt;/b&gt;)&amp;nbsp;&lt;br&gt;&amp;nbsp;&lt;b&gt;JdbcSourceConnector&lt;/b&gt;" vertex="1">
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="JDBC Source:(&lt;b&gt;Plugin Jar&lt;/b&gt;)&amp;nbsp;&lt;br&gt;&amp;nbsp;&lt;b&gt;JdbcSourceConnector(T2)&lt;/b&gt;" vertex="1">
           <mxGeometry height="45" width="209" x="-1654.5" y="235" as="geometry" />
         </mxCell>
-        <mxCell id="8mJPIM1YLS5qtY20Rw9D-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Neo4J Sink(&lt;b&gt;Plugin&lt;/b&gt; &lt;b&gt;Jar&lt;/b&gt;)&lt;br&gt;&lt;b&gt;Neo4JConnector&lt;/b&gt;" vertex="1">
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Neo4J Sink(&lt;b&gt;Plugin&lt;/b&gt; &lt;b&gt;Jar&lt;/b&gt;)&lt;br&gt;&lt;b&gt;Neo4JConnector(T2)&lt;/b&gt;" vertex="1">
           <mxGeometry height="45" width="209" x="-1654.5" y="285" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-5" parent="1" style="shape=ext;double=1;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="1139.47" width="1129.56" x="2100" y="-2400" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-18" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="400" width="950" x="2200" y="-2330" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="-neo4j.yaml&amp;nbsp; &amp;nbsp; &amp;nbsp; -namespace: graph&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;-same GKE Cluster" vertex="1">
+          <mxGeometry height="30" width="330" x="2210" y="-2320" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-20" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="StatefulSet neo4j&lt;br&gt;replicas 1" vertex="1">
+          <mxGeometry height="45" width="116" x="2560" y="-2280" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-27" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-28" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Pod neo4j-0&lt;br&gt;image neo4j: 5-community" vertex="1">
+          <mxGeometry height="45" width="180" x="2539" y="-2170" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-43" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.3;entryY=0.003;entryDx=0;entryDy=0;entryPerimeter=0;" target="8mJPIM1YLS5qtY20Rw9D-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Service neo4j.graph.svc&lt;div&gt;7687 Bolt.&amp;nbsp; &amp;nbsp; 7474 internal&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="186" x="2264" y="-2060" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Secret neo4j-auth" vertex="1">
+          <mxGeometry height="45" width="180" x="2596" y="-2060" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-44" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-31">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="PVC mounted at /data" vertex="1">
+          <mxGeometry height="45" width="150" x="2910" y="-2060" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-25" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-20" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.437;entryY=0.029;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-21">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-26" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-21" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-22">
+          <mxGeometry relative="1" x="0.3581" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="600" width="950" x="2200" y="-1890" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-47" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.25;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="INPUT&amp;nbsp;&lt;br&gt;BOLT 7687&lt;div&gt;CYPHER MERGE&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="180" x="2394" y="-1880" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Transaction log&lt;br&gt;/data/transactions" vertex="1">
+          <mxGeometry height="70" width="150" x="2583" y="-1771" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-34" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Page Cache Pod Memory" vertex="1">
+          <mxGeometry height="45" width="180" x="2574" y="-1670" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="100" width="926" x="2208" y="-1594" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Store files&amp;nbsp; &amp;nbsp;&lt;b&gt;/data/databases/neo4j&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="252" x="2185" y="-1596" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-54" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Node store&lt;br&gt;&lt;b&gt;neostore.nodestore.db&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="252" x="2235" y="-1568" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-38" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Relationship store&lt;div&gt;&lt;b&gt;neostore.relationshipstore.db&lt;/b&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="45" width="252" x="2557" y="-1568" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-56" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-39" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-40">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="2830" y="-1545.5" />
+              <mxPoint x="2830" y="-1434" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-39" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Property store&lt;br&gt;&lt;b&gt;neostore.propertystore.db&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="252" x="2863" y="-1568" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-58" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-41">
+          <mxGeometry relative="1" x="-0.0009" as="geometry">
+            <Array as="points">
+              <mxPoint x="2673" y="-1340" />
+              <mxPoint x="2210" y="-1340" />
+              <mxPoint x="2210" y="-1341.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-40" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Schema&lt;br&gt;unique constraint on id&lt;br&gt;vector index&lt;br&gt;screen_embedding" vertex="1">
+          <mxGeometry height="70" width="180" x="2583" y="-1469" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-41" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="OUTPUT&lt;br&gt;Bolt 7687&lt;br&gt;Cypher MATCH" vertex="1">
+          <mxGeometry height="55" width="116" x="2091" y="-1369" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-45" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-31" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.609;entryY=-0.02;entryDx=0;entryDy=0;entryPerimeter=0;" target="8mJPIM1YLS5qtY20Rw9D-33" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="2740" y="-1680" as="sourcePoint" />
+            <mxPoint x="2790" y="-1730" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-46" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.916;entryY=0.483;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-31">
+          <mxGeometry relative="1" x="-0.64" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-49" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.466;entryY=0.026;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-50" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.492;entryY=0.04;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-51" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.972;entryY=0.867;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-53" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-34" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.841;entryY=0.002;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-35">
+          <mxGeometry relative="1" x="-0.1702" as="geometry">
+            <Array as="points">
+              <mxPoint x="2986.8" y="-1647.5" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-55" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-38" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.553;entryY=0.048;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-40">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-57" edge="1" parent="1" source="8mJPIM1YLS5qtY20Rw9D-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="8mJPIM1YLS5qtY20Rw9D-41">
+          <mxGeometry relative="1" x="-0.5375" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-59" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Architecture inside neo4j-0&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="252" x="2863" y="-1880" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
