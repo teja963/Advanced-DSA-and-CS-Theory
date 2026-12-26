@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="Q_ZsLJstPfYgno72QKXt">
-    <mxGraphModel dx="4752" dy="1894" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="8630" dy="5130" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -96,7 +96,7 @@
         <mxCell id="IJyYXr3EG7hztX1UU505-54" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.direct_data;whiteSpace=wrap;" value="" vertex="1">
           <mxGeometry height="150" width="180" x="895" y="120" as="geometry" />
         </mxCell>
-        <mxCell id="IJyYXr3EG7hztX1UU505-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Starrocks Connector&lt;/b&gt;&lt;/font&gt;" vertex="1">
+        <mxCell id="IJyYXr3EG7hztX1UU505-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;sink.Starrocks Connector&lt;/b&gt;&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="170" x="895" y="89" as="geometry" />
         </mxCell>
         <mxCell id="IJyYXr3EG7hztX1UU505-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;FORMAT&lt;/b&gt;:&lt;/div&gt;&lt;div&gt;-&lt;b&gt;json&lt;/b&gt;&lt;/div&gt;&lt;div&gt;-WAL sinks use sink(v2)version&lt;/div&gt;&lt;div&gt;-Read Sink config from Flink SQL&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
@@ -109,6 +109,17 @@
               <mxPoint x="2450" />
             </Array>
             <mxPoint x="2540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-4" edge="1" parent="1" source="IJyYXr3EG7hztX1UU505-58" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="XvebUpeBqL2pBG6iBFPe-7">
+          <mxGeometry relative="1" x="-0.8013" as="geometry">
+            <Array as="points">
+              <mxPoint x="2490" y="365" />
+              <mxPoint x="2490" y="-780" />
+              <mxPoint x="-1380" y="-780" />
+              <mxPoint x="-1380" y="260" />
+            </Array>
+            <mxPoint x="-1390" y="260" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="IJyYXr3EG7hztX1UU505-58" parent="1" style="shape=ext;double=1;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
@@ -619,18 +630,18 @@
           <mxGeometry height="174.5" width="280" x="2570" y="-94.5" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-1" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="220" width="220" x="-17" y="-969" as="geometry" />
+          <mxGeometry height="220" width="220" x="-17" y="-1435" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;VIEWS&lt;/font&gt;&lt;/b&gt;" vertex="1">
-          <mxGeometry height="50" width="200" x="-10" y="-1018" as="geometry" />
+          <mxGeometry height="50" width="200" x="-7" y="-1155" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Saved queries=&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;font size=&quot;4&quot;&gt;&lt;b&gt;Simple Table name&lt;br&gt;&lt;/b&gt;&lt;/font&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;which combines one or more tables&amp;nbsp;&lt;/font&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="215" x="-12" y="-879" as="geometry" />
+          <mxGeometry height="30" width="215" x="-12" y="-1345" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-10" edge="1" parent="1" source="g2y2TbSnuavHlpRjAEpv-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="IJyYXr3EG7hztX1UU505-59">
           <mxGeometry relative="1" x="0.2698" as="geometry">
             <Array as="points">
-              <mxPoint x="1700" y="-595" />
+              <mxPoint x="1700" y="-1064" />
             </Array>
             <mxPoint x="1710" y="-320" as="targetPoint" />
           </mxGeometry>
@@ -646,18 +657,18 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-6" parent="1" style="shape=ext;double=1;whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="470" width="470" x="770" y="-830" as="geometry" />
+          <mxGeometry height="470" width="470" x="770" y="-1303" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 24px;&quot;&gt;External Catalog&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;&lt;br&gt;&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Source, Metadata, Data&lt;/font&gt;&lt;/b&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="220" width="292.5" x="860" y="-950" as="geometry" />
+          <mxGeometry height="220" width="292.5" x="860" y="-1423" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;jdbc&lt;/font&gt;&lt;/b&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;: PostgreSQL, MYSQL, Oracle, SQL Server, Click House&lt;/span&gt;&lt;/font&gt;&lt;div&gt;&lt;font&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;Tables&lt;/font&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt; Hive, Iceberg, Hudi, Delta, Elasticsearch, Paimon, Kudu&lt;/span&gt;&lt;/b&gt;&lt;/font&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 18px;&quot;&gt;All format&lt;/font&gt;&lt;span style=&quot;font-size: 14px;&quot;&gt;: Unified&lt;/span&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="380" width="440" x="785" y="-770" as="geometry" />
+          <mxGeometry height="380" width="440" x="785" y="-1243" as="geometry" />
         </mxCell>
         <mxCell id="g2y2TbSnuavHlpRjAEpv-14" edge="1" parent="1" style="endArrow=classic;html=1;rounded=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
-            <mxPoint x="120" y="-710" as="sourcePoint" />
-            <mxPoint x="120" y="-740" as="targetPoint" />
+            <mxPoint x="120" y="-1176" as="sourcePoint" />
+            <mxPoint x="120" y="-1206" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="JcuWZLHsS8QbQWgBoBUI-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;div&gt;Creates and Schedules the job. Coordinates checkpoints&lt;/div&gt;&lt;/div&gt;" vertex="1">
@@ -871,10 +882,10 @@
         <mxCell id="eqcLmW0X8bdVPFBTBdOi-45" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;WHO READS WHAT?&lt;/b&gt;&lt;div&gt;&lt;b&gt;-&lt;/b&gt;Partition Assign&lt;/div&gt;&lt;div&gt;-Rebalance(change partition assg) &amp;amp; committed offset&lt;/div&gt;&lt;div&gt;-membership, heartbeat,&lt;/div&gt;&lt;div&gt;session timeout&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="252" x="-630" y="-80" as="geometry" />
         </mxCell>
-        <mxCell id="eqcLmW0X8bdVPFBTBdOi-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;T1: Logical Stream&lt;/b&gt;" vertex="1">
+        <mxCell id="eqcLmW0X8bdVPFBTBdOi-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;T1: Logical Stream&lt;/b&gt;&lt;div&gt;&lt;b&gt;cdc-wal-avro.*&lt;/b&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="230" x="-913.5" y="45" as="geometry" />
         </mxCell>
-        <mxCell id="eqcLmW0X8bdVPFBTBdOi-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;T2 Logical Stream&lt;/b&gt;" vertex="1">
+        <mxCell id="eqcLmW0X8bdVPFBTBdOi-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;T2 Logical Stream&lt;br&gt;graph.*&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="230" x="-635" y="45" as="geometry" />
         </mxCell>
         <mxCell id="eqcLmW0X8bdVPFBTBdOi-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;BRO1&lt;/b&gt; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &lt;b&gt;BRO2&lt;/b&gt;&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;b&gt;BRO3&lt;/b&gt;" vertex="1">
@@ -1038,10 +1049,10 @@
           <mxGeometry height="45" width="196" x="-2290" y="452" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-7" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="359" width="359" x="-1681" y="1" as="geometry" />
+          <mxGeometry height="456" width="456" x="-1870" y="1" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;KAFKA CONNECT CLUSTER(.yaml)&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="340" x="-1671" y="-30" as="geometry" />
+          <mxGeometry height="30" width="340" x="-1819" y="-30" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-15" edge="1" parent="1" source="Xwf5mjqP0tRMwdR2nsjf-18" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.277;entryY=0.452;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.387;exitY=0.958;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
           <mxGeometry height="50" relative="1" width="50" as="geometry">
@@ -1056,125 +1067,117 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-17" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="45" width="320" x="-1661" y="13.25" as="geometry" />
+          <mxGeometry height="45" width="407.5" x="-1845" y="13.25" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-24" edge="1" parent="1" source="XvebUpeBqL2pBG6iBFPe-18" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.302;entryY=0.044;entryDx=0;entryDy=0;entryPerimeter=0;" target="XvebUpeBqL2pBG6iBFPe-19" value="">
           <mxGeometry relative="1" x="-0.5813" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;StatefulSet : debz-connect&lt;/b&gt;&lt;div&gt;Kubernetes object that manages multiple pods&lt;br&gt;&lt;div&gt;Replicas: 3&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="310" x="-1657.5" y="22.75" as="geometry" />
+          <mxGeometry height="30" width="310" x="-1790.5" y="22.75" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-27" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-1561.4999999999998" y="125" as="sourcePoint" />
-            <mxPoint x="-1602" y="149" as="targetPoint" />
+            <mxPoint x="-1745.4999999999998" y="125" as="sourcePoint" />
+            <mxPoint x="-1786" y="149" as="targetPoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Container Image:&lt;br&gt;&lt;/b&gt;quay.io/debezium/connect:3.6.0.Final" vertex="1">
-          <mxGeometry height="39.5" width="265" x="-1633" y="86.5" as="geometry" />
+        <mxCell id="XvebUpeBqL2pBG6iBFPe-19" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Container Image:&lt;br&gt;&lt;/b&gt;quay.io/debezium/connect:3.6.0.Final(&lt;b&gt;Image already has postgres Jar)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="39.5" width="407.5" x="-1841.5" y="86.5" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-1" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
-              <mxPoint x="-1516" y="209" />
-              <mxPoint x="-1516" y="167" />
+              <mxPoint x="-1700" y="209" />
+              <mxPoint x="-1700" y="167" />
             </Array>
-            <mxPoint x="-1537" y="209" as="sourcePoint" />
-            <mxPoint x="-1491" y="167" as="targetPoint" />
+            <mxPoint x="-1721" y="209" as="sourcePoint" />
+            <mxPoint x="-1675" y="167" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Worker pods&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;&lt;br&gt;&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="118" width="130" x="-1661" y="150" as="geometry" />
+          <mxGeometry height="118" width="130" x="-1845" y="150" as="geometry" />
         </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Running Connector Instances(01,02,03)&lt;/b&gt;&lt;div&gt;include each slot + publication&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="252" x="-1623" y="313" as="geometry" />
-        </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-55" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
-          <mxGeometry relative="1" as="geometry">
-            <mxPoint x="-1378" y="289.9999999999998" as="sourcePoint" />
-            <mxPoint x="-1453.9999999999998" y="313.0000000000002" as="targetPoint" />
-          </mxGeometry>
+        <mxCell id="XvebUpeBqL2pBG6iBFPe-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;&lt;br&gt;Running Connector Instances[Tasks]&lt;/b&gt;&lt;div&gt;-postgres-connector.*(1,2,3).json[include each slot + publication]&lt;br&gt;-starrocks-graph-source.json&lt;/div&gt;&lt;div&gt;-neo4j-graph-sink.json&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="407.5" x="-1842.5" y="390" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-45" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="140" width="140" x="-1491" y="150" as="geometry" />
+          <mxGeometry height="230" width="230" x="-1665" y="150" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-47" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="30" width="120" x="-1480" y="171" as="geometry" />
+          <mxGeometry height="60" width="209" x="-1654.5" y="169" as="geometry" />
         </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Debezium Postgresql connector&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="130" x="-1486" y="174" as="geometry" />
+        <mxCell id="XvebUpeBqL2pBG6iBFPe-48" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Debezium Postgres connector&lt;/b&gt;&lt;div&gt;&lt;b&gt;Plugin Jar: &lt;/b&gt;pgoutput&lt;/div&gt;&lt;div&gt;(WAL changes through pgoutput + replication slot&lt;br&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="30" width="180" x="-1638" y="190" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-49" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Apicurio Avro Convertor" vertex="1">
-          <mxGeometry height="30" width="120" x="-1480" y="213" as="geometry" />
+          <mxGeometry height="15" width="209" x="-1656" y="337" as="geometry" />
         </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Postgresql JDBC&amp;nbsp;&lt;div&gt;libraries&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="120" x="-1480" y="254" as="geometry" />
+        <mxCell id="XvebUpeBqL2pBG6iBFPe-50" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Postgresql JDBC&amp;nbsp;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;libraries&lt;/span&gt;" vertex="1">
+          <mxGeometry height="15" width="209" x="-1656" y="358" as="geometry" />
         </mxCell>
-        <mxCell id="XvebUpeBqL2pBG6iBFPe-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Installed Plugins&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="130" x="-1485" y="146" as="geometry" />
+        <mxCell id="XvebUpeBqL2pBG6iBFPe-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Installed Plugins(Jars)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="150" x="-1618" y="145" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-56" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;WAL changes&lt;/b&gt;&lt;div&gt;&lt;b&gt;through pgoutput&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;+&lt;/b&gt;&lt;/div&gt;&lt;div&gt;&lt;b&gt;replication_slot&lt;/b&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="80" width="140" x="-1918" y="260" as="geometry" />
+          <mxGeometry height="80" width="140" x="-1921" y="692" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-59" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="P1" vertex="1">
-          <mxGeometry height="70" width="30" x="-1611" y="180" as="geometry" />
+          <mxGeometry height="70" width="30" x="-1795" y="180" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-60" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="P0" vertex="1">
-          <mxGeometry height="70" width="30" x="-1653" y="180" as="geometry" />
+          <mxGeometry height="70" width="30" x="-1837" y="180" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-61" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="P2" vertex="1">
-          <mxGeometry height="70" width="30" x="-1570" y="179" as="geometry" />
+          <mxGeometry height="70" width="30" x="-1754" y="179" as="geometry" />
         </mxCell>
         <mxCell id="XvebUpeBqL2pBG6iBFPe-62" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="REST API: 8083" vertex="1">
-          <mxGeometry height="30" width="120" x="-1658.5" y="244" as="geometry" />
+          <mxGeometry height="30" width="120" x="-1842.5" y="244" as="geometry" />
         </mxCell>
-        <mxCell id="hZdqeGHtEXTP2DLZD5Dy-13" edge="1" parent="1" source="hZdqeGHtEXTP2DLZD5Dy-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.999;entryY=0.555;entryDx=0;entryDy=0;entryPerimeter=0;exitX=0.883;exitY=0.861;exitDx=0;exitDy=0;exitPerimeter=0;">
-          <mxGeometry relative="1" x="0.0758" as="geometry">
+        <mxCell id="hZdqeGHtEXTP2DLZD5Dy-13" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;">
+          <mxGeometry relative="1" x="0.2617" as="geometry">
             <Array as="points">
-              <mxPoint x="-1408" y="394.8" />
-              <mxPoint x="-1408" y="350.7" />
-              <mxPoint x="-1329" y="350.7" />
-              <mxPoint x="-1329" y="218.4" />
+              <mxPoint x="-1385" y="497.5" />
+              <mxPoint x="-1385" y="348.1" />
             </Array>
-            <mxPoint x="-1408" y="377.65" as="sourcePoint" />
-            <mxPoint x="-1349.1399999999999" y="218.35000000000005" as="targetPoint" />
+            <mxPoint x="-1517" y="497.5" as="sourcePoint" />
+            <mxPoint x="-1446" y="348.0999999999999" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="160" width="300" x="-1671" y="400" as="geometry" />
+          <mxGeometry height="160" width="300" x="-1762" y="518" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-3" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
-          <mxGeometry height="56" width="56" x="-1653" y="425" as="geometry" />
+          <mxGeometry height="56" width="56" x="-1744" y="543" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
-          <mxGeometry height="45" width="258" x="-1648" y="502.5" as="geometry" />
+          <mxGeometry height="45" width="258" x="-1739" y="620.5" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-19" edge="1" parent="1" source="hZdqeGHtEXTP2DLZD5Dy-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hZdqeGHtEXTP2DLZD5Dy-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-5" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="&lt;span style=&quot;color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial; float: none; display: inline !important;&quot;&gt;Value Avro&lt;/span&gt;&lt;div style=&quot;forced-color-adjust: none; color: rgb(0, 0, 0); font-family: Helvetica; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: center; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(236, 236, 236); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;&quot;&gt;Converter&lt;/div&gt;" vertex="1">
-          <mxGeometry height="56" width="56" x="-1549" y="425" as="geometry" />
+          <mxGeometry height="56" width="56" x="-1640" y="543" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-6" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="Registry" vertex="1">
-          <mxGeometry height="56" width="56" x="-1448" y="425" as="geometry" />
+          <mxGeometry height="56" width="56" x="-1539" y="543" as="geometry" />
         </mxCell>
-        <mxCell id="hZdqeGHtEXTP2DLZD5Dy-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;APICURIO SCHEMA REGISTRY&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="277.5" x="-1657.5" y="369" as="geometry" />
+        <mxCell id="hZdqeGHtEXTP2DLZD5Dy-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;APICURIO SCHEMA REGISTRY(.yaml)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="277.5" x="-1748.5" y="487" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="own StatefulSet, not a connected plugin" vertex="1">
-          <mxGeometry height="15" width="258" x="-1648" y="405" as="geometry" />
+          <mxGeometry height="15" width="258" x="-1739" y="523" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-18" edge="1" parent="1" source="hZdqeGHtEXTP2DLZD5Dy-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="hZdqeGHtEXTP2DLZD5Dy-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Key Avro&lt;div&gt;Converter&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="-1657" y="438" as="geometry" />
+          <mxGeometry height="30" width="60" x="-1748" y="556" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;TLS keystore and trustore&lt;/b&gt;&lt;div&gt;/opt/schema-registry-tls&lt;/div&gt;&lt;div&gt;/opt/schema-registry-trustore&lt;/div&gt;" vertex="1">
-          <mxGeometry height="30" width="230" x="-1630" y="510" as="geometry" />
+          <mxGeometry height="30" width="230" x="-1721" y="628" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="schema_id" vertex="1">
-          <mxGeometry height="15" width="91" x="-1412" y="370" as="geometry" />
+          <mxGeometry height="15" width="91" x="-1503" y="473" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-21" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;connect-configs&lt;/b&gt;&lt;/font&gt;&lt;div&gt;config.storage.topic&lt;br&gt;&lt;div&gt;-connector configuration&lt;/div&gt;&lt;/div&gt;&lt;div&gt;-replication factor&lt;/div&gt;" vertex="1">
           <mxGeometry height="80" width="160" x="-972" y="490" as="geometry" />
@@ -1189,26 +1192,17 @@
             <mxGeometry height="80" width="160" x="-484.5" y="490" as="geometry" />
           </mxCell>
         </UserObject>
-        <mxCell id="hZdqeGHtEXTP2DLZD5Dy-26" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;rotation=90;" value="" vertex="1">
-          <mxGeometry height="150" width="100" x="-1903" y="96" as="geometry" />
-        </mxCell>
-        <mxCell id="hZdqeGHtEXTP2DLZD5Dy-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Plugin&lt;/font&gt;&lt;/b&gt;:&lt;div&gt;&lt;b&gt;-pgoutput(*)&lt;/b&gt;&lt;/div&gt;&lt;div&gt;-wal2json&lt;/div&gt;&lt;div&gt;-decoderbufs&lt;/div&gt;" vertex="1">
-          <mxGeometry height="56" width="116" x="-1921" y="146" as="geometry" />
-        </mxCell>
-        <mxCell id="hZdqeGHtEXTP2DLZD5Dy-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;PostgresConnector&lt;/font&gt;&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;(inside the connect worker)&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="45" width="130" x="-1918" y="75" as="geometry" />
-        </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-29" parent="1" style="shape=datastore;whiteSpace=wrap;html=1;" value="&lt;b&gt;Schemas&lt;/b&gt;:&lt;div&gt;-Tables:&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;-Columns&lt;/div&gt;" vertex="1">
           <mxGeometry height="95" width="120" x="-2509" y="92.75" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-30" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.direct_data;whiteSpace=wrap;" value="" vertex="1">
-          <mxGeometry height="160" width="265" x="-1297" y="168" as="geometry" />
+          <mxGeometry height="160" width="265" x="-1337" y="136" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;CONNECTOR:&lt;/font&gt;&lt;/b&gt;&lt;/div&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;&lt;b&gt;Kafka Producers inside the connect worker&lt;/b&gt;(write avro CDC events)&lt;/font&gt;" vertex="1">
-          <mxGeometry height="30" width="244" x="-1290" y="113" as="geometry" />
+          <mxGeometry height="30" width="244" x="-1330" y="81" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-32" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1.Serialization(record-byte)&lt;div&gt;2. Metadatalookup(T1,P0)&lt;/div&gt;&lt;div&gt;3. Record accumulation&lt;/div&gt;&lt;div&gt;&lt;b&gt;Settings&lt;/b&gt;:&lt;/div&gt;&lt;div&gt;-acks: &quot;all&quot;&lt;/div&gt;&lt;div&gt;-idempotence: &quot;true&quot;&lt;/div&gt;&lt;div&gt;-retries&lt;/div&gt;&lt;div&gt;-batch.size: 131072&lt;/div&gt;&lt;div&gt;-linger: 5ms&lt;/div&gt;&lt;div&gt;-compression.type: &quot;lz4&quot;&lt;/div&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="160" width="170" x="-1272" y="174" as="geometry" />
+          <mxGeometry height="160" width="170" x="-1312" y="142" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-33" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;rotation=90;" value="" vertex="1">
           <mxGeometry height="170" width="130" x="-215" y="101" as="geometry" />
@@ -1220,23 +1214,23 @@
           <mxGeometry height="60" width="130" x="-228" y="151.5" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-39" edge="1" parent="1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;">
-          <mxGeometry relative="1" x="-0.6174" as="geometry">
+          <mxGeometry relative="1" x="-0.7031" as="geometry">
             <Array as="points">
-              <mxPoint x="-1880" y="-482" />
-              <mxPoint x="317" y="-482" />
+              <mxPoint x="-1880" y="-360" />
+              <mxPoint x="317" y="-360" />
             </Array>
-            <mxPoint x="-1880" y="-180" as="sourcePoint" />
+            <mxPoint x="-1880" y="-320" as="sourcePoint" />
             <mxPoint x="317" y="-200" as="targetPoint" />
           </mxGeometry>
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-36" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;rotation=90;" value="" vertex="1">
-          <mxGeometry height="150" width="100" x="-1903" y="-159" as="geometry" />
+          <mxGeometry height="150" width="100" x="-1913" y="-305" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;Postgres-cdc Connector&lt;/font&gt;&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="170" x="-1940" y="-165" as="geometry" />
+          <mxGeometry height="30" width="170" x="-1950" y="-311" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot;&gt;pgoutput&lt;/font&gt;&lt;/b&gt;" vertex="1">
-          <mxGeometry height="30" width="60" x="-1893" y="-99" as="geometry" />
+          <mxGeometry height="30" width="60" x="-1903" y="-245" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-40" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;" value="" vertex="1">
           <mxGeometry height="1400" width="1400" x="1120" y="1200" as="geometry" />
@@ -1935,8 +1929,8 @@
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-277" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Depends&lt;br&gt;on&lt;br&gt;sink parallelism&lt;br&gt;&amp;amp;&lt;br&gt;Partitioning&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="706" y="379" as="geometry" />
         </mxCell>
-        <mxCell id="hZdqeGHtEXTP2DLZD5Dy-278" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;snapshot.mode:&lt;br&gt;initial&lt;/b&gt;: Default. &lt;b&gt;snapshot&lt;/b&gt;(&lt;b&gt;one-time copy&lt;/b&gt;) only when no offset exists, then stream&lt;div&gt;&lt;b&gt;initial_only&lt;/b&gt;: snapshot, then stop. No Streaming&lt;/div&gt;&lt;div&gt;&lt;b&gt;always&lt;/b&gt;: snapshot on every connector start, then stream&lt;br&gt;&lt;b&gt;no_data&lt;/b&gt;: No snapshot, Stream from the Stored LSN&lt;/div&gt;&lt;div&gt;&lt;b&gt;when_needed&lt;/b&gt;: Snapshot only if no offset exists, or the stored LSN is no longer on the server&lt;/div&gt;&lt;div&gt;&lt;b&gt;configuration_based&lt;/b&gt;: you choose the pieces: snapshot data, snapshot schema, then streaming&lt;/div&gt;&lt;div&gt;&lt;b&gt;custom&lt;/b&gt;: Your own Snapshottter class, named by snapshot.mode.custom.name&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
-          <mxGeometry height="230" width="310" x="-2007" y="350" as="geometry" />
+        <mxCell id="hZdqeGHtEXTP2DLZD5Dy-278" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;snapshot.mode:&lt;br&gt;initial&lt;/b&gt;: Default. &lt;b&gt;snapshot&lt;/b&gt;(&lt;b&gt;one-time copy&lt;/b&gt;) only when no offset exists, then stream&lt;br&gt;&lt;b style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;initial_only&lt;/b&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;: snapshot, then stop. No Streaming&lt;/span&gt;&lt;div&gt;&lt;b&gt;always&lt;/b&gt;: snapshot on every connector start, then stream&lt;br&gt;&lt;b&gt;no_data&lt;/b&gt;: No snapshot, Stream from the Stored LSN&lt;/div&gt;&lt;div&gt;&lt;b&gt;when_needed&lt;/b&gt;: Snapshot only if no offset exists, or the stored LSN is no longer on the server&lt;/div&gt;&lt;div&gt;&lt;b&gt;configuration_based&lt;/b&gt;: you choose the pieces: snapshot data, snapshot schema, then streaming&lt;/div&gt;&lt;div&gt;&lt;b&gt;custom&lt;/b&gt;: Your own Snapshottter class, named by snapshot.mode.custom.name&amp;nbsp; &amp;nbsp; &amp;nbsp;&lt;br&gt;&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="230" width="310" x="-2430" y="530" as="geometry" />
         </mxCell>
         <mxCell id="hZdqeGHtEXTP2DLZD5Dy-279" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1 RocksDB State for operator instance" vertex="1">
           <mxGeometry height="30" width="130" x="119.38" y="492" as="geometry" />
@@ -1949,6 +1943,15 @@
         </mxCell>
         <mxCell id="llo-EfUBG_ShE9JwT7wm-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="execution.checkpointing.mode&lt;b&gt;= AT_LEAST_ONCE, EXACTLY_ONCE(*), AT_MOST_ONCE&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="610.62" x="119.38" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Connector is a plugin that runs as a task inside these pods" vertex="1">
+          <mxGeometry height="30" width="419" x="-1853" y="-72" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="JDBC Source:(&lt;b&gt;Plugin Jar&lt;/b&gt;)&amp;nbsp;&lt;br&gt;&amp;nbsp;&lt;b&gt;JdbcSourceConnector&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="209" x="-1654.5" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="8mJPIM1YLS5qtY20Rw9D-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Neo4J Sink(&lt;b&gt;Plugin&lt;/b&gt; &lt;b&gt;Jar&lt;/b&gt;)&lt;br&gt;&lt;b&gt;Neo4JConnector&lt;/b&gt;" vertex="1">
+          <mxGeometry height="45" width="209" x="-1654.5" y="285" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
