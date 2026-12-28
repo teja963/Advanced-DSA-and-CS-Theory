@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="Q_ZsLJstPfYgno72QKXt">
-    <mxGraphModel dx="12654" dy="8485" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="4885" dy="4132" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -1949,7 +1949,7 @@
         <mxCell id="llo-EfUBG_ShE9JwT7wm-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;b&gt;KAFKA CONSUMERS:&lt;/b&gt;" vertex="1">
           <mxGeometry height="30" width="265" x="131" y="628" as="geometry" />
         </mxCell>
-        <mxCell id="llo-EfUBG_ShE9JwT7wm-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="execution.checkpointing.mode&lt;b&gt;= AT_LEAST_ONCE, EXACTLY_ONCE(*), AT_MOST_ONCE&lt;/b&gt;" vertex="1">
+        <mxCell id="llo-EfUBG_ShE9JwT7wm-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="execution.checkpointing.mode&lt;b&gt;= AT_LEAST_ONCE, EXACTLY_ONCE(*), AT_MOST_ONCE&lt;/b&gt;&lt;div&gt;&lt;b&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;&lt;span style=&quot;white-space: pre;&quot;&gt;&#x9;&lt;/span&gt;(r-2,w,crash)&amp;nbsp; , (r,w,commit) , (r, commit, write)&lt;/b&gt;&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="610.62" x="119.38" y="666" as="geometry" />
         </mxCell>
         <mxCell id="8mJPIM1YLS5qtY20Rw9D-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Connector is a plugin that runs as a task inside these pods" vertex="1">
